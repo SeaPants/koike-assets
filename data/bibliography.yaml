@@ -20,6 +20,16 @@ EmphasizeName:
     - "2019年度 東京工芸大学 杉浦六右衛門賞, (2020.03)"
     - "2017年度 東京工芸大学 工学部同窓会長賞, (2018.03)"
 
+25StudentAwards:
+  Style: AwardList
+  NameJa: 指導学生の受賞
+  NameEn: Awards Received by Supervised Students
+  Title: Student Awards
+  Items:
+    - "第37回教育・学習支援システム若手の会 最優秀奨励賞（受賞者: 前田新太郎）, (2026.10)"
+    - "第37回教育・学習支援システム若手の会 優秀奨励賞（受賞者: Jean Paul Pierret Robles）, (2026.10)"
+    - "第51回教育システム情報学会全国大会 全国大会奨励賞 ノミネート, (2026.09) (Pierret Robles, J. P., 古池謙人, & 東本崇仁. (2026). 誤り探索学習の再構成学習法に基づく再解釈. 教育システム情報学会全国大会講演論文集, 15–16.)"
+
 30Refereed:
   Style: PublicationList
   NameJa: 査読付き論文
