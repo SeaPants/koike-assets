@@ -237,6 +237,9 @@
           Value: Japan Society of Kansei Engineering (JSKE)
     - Name: Academic Society
       Items:
+        - Start: "2026.12"
+          End: Present #委嘱to "2028.11.30"
+          Value: Member of the Industry Collaboration Committee, the Japanese Society for Artificial Intelligence
         - Start: "2026.06"
           End: Present #委嘱to "2028.06.07"
           Value: Member of Organizing Committee, Technical Committee on Educational Technology (ET), Institute of Electronics, Information and Communication Engineers
